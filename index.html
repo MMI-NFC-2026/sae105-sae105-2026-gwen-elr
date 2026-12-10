@@ -6,6 +6,8 @@
   <title>Le Dé Rouge — ludothèque associative à Audincourt</title>
   <meta name="description" content="Plus de 800 jeux à emprunter ou à essayer sur place, une soirée jeux chaque vendredi : la ludothèque associative du Dé Rouge, place des Halles à Audincourt.">
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/script.js" defer></script>
 </head>
 <body>
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -27,7 +29,7 @@
     </nav>
   </header>
 
-  <main id="contenu">
+  <main id="contenu" class="accueil">
     <section class="accroche">
       <p class="etiquette">Ludothèque associative</p>
       <h1>Plus de 800 jeux. Une seule règle : jouer ensemble.</h1>
@@ -38,7 +40,7 @@
     <section class="coups-de-coeur" aria-labelledby="titre-coups-de-coeur">
       <h2 id="titre-coups-de-coeur">Les coups de cœur du moment</h2>
       <p>Choisis par l’équipe, disponibles à l’emprunt. Le prêt dure trois semaines.</p>
-      <ul class="cartes">
+      <ul class="cartes cartes--carrousel" id="carrousel-coups-de-coeur">
         <li class="cartes__item">
           <article class="carte">
             <img class="carte__photo" src="medias/item-1-lanterne.webp" alt="Des mains déplacent des pions sur un grand plateau, entouré de cartes à portraits" width="1920" height="1280" loading="lazy">
@@ -79,6 +81,10 @@
           </article>
         </li>
       </ul>
+      <div class="carrousel-boutons">
+        <button class="bouton-carrousel" type="button" aria-label="Jeu précédent" aria-controls="carrousel-coups-de-coeur" aria-disabled="true"><svg class="icone icone--fleche-gauche" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></button>
+        <button class="bouton-carrousel" type="button" aria-label="Jeu suivant" aria-controls="carrousel-coups-de-coeur" aria-disabled="false"><svg class="icone icone--fleche" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+      </div>
       <a class="bouton bouton--contour" href="jeux.html">Tous les jeux sélectionnés<svg class="icone icone--fleche" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </section>
 
