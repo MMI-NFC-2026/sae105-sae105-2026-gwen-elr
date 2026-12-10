@@ -1,5 +1,11 @@
 const mouvementReduit = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+document.querySelectorAll("[data-fin]").forEach((element) => {
+  if (new Date() >= new Date(element.dataset.fin)) {
+    element.hidden = true;
+  }
+});
+
 const boutonMenu = document.querySelector(".menu-bouton");
 
 if (boutonMenu) {

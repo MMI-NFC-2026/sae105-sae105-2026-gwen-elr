@@ -175,6 +175,14 @@ address {
   font-style: normal;
 }
 
+sup {
+  position: relative;
+  top: -0.5em;
+  font-size: 0.75em;
+  line-height: 0;
+  vertical-align: baseline;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -525,6 +533,17 @@ address {
   flex-direction: column;
   gap: var(--espace-4);
   padding: var(--espace-8) var(--gouttiere);
+}
+
+.bandeau {
+  padding: var(--espace-1) var(--gouttiere);
+  background-color: var(--surface-inverse);
+  color: var(--texte-alternatif);
+  font-weight: var(--graisse-fort);
+}
+
+.bandeau[hidden] {
+  display: none;
 }
 
 .accroche {
