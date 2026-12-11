@@ -7,7 +7,7 @@
   <meta name="description" content="Ouverte en 2012, la ludothèque associative du Dé Rouge prête plus de 800 jeux à 350 familles. Son histoire, son équipe et ses partenaires.">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.add("js");</script>
-  <script src="js/script.js" defer></script>
+  <script src="src/js/script.js" defer></script>
 </head>
 <body>
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -16,7 +16,7 @@
     <a class="logo" href="index.html"><svg class="icone icone--logo" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>Le Dé Rouge</a>
 
     <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu-principal">
-      <svg class="icone icone--menu" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><span class="sr-only">Menu</span>
+      <svg class="icone icone--menu" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><svg class="icone icone--fermer" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span class="sr-only">Menu</span>
     </button>
 
     <nav class="nav-principale" id="menu-principal" aria-label="Navigation principale">
@@ -41,9 +41,9 @@
     <p class="chapo">Ouverte en 2012, la ludothèque du Dé Rouge prête plus de 800 jeux à 350 familles adhérentes. Une association de 25 bénévoles et 2 ludothécaires.</p>
 
     <figure class="video">
-      <video controls preload="metadata" width="1280" height="720">
+      <video controls preload="none" width="1280" height="720" poster="medias/soiree-jeux.webp">
         <source src="medias/soiree-jeux.mp4" type="video/mp4">
-        <track kind="subtitles" src="medias/soiree-jeux.vtt" srclang="fr" label="Français" default>
+        <track kind="captions" src="medias/soiree-jeux.vtt" srclang="fr" label="Français" default>
         <p>Votre navigateur ne lit pas cette vidéo. <a href="medias/soiree-jeux.mp4">Télécharger la vidéo</a>.</p>
       </video>
       <figcaption>Une soirée jeux au Dé Rouge — 1 min 20, sous-titrée</figcaption>
@@ -83,10 +83,10 @@
     <section aria-labelledby="titre-partenaires">
       <h2 id="titre-partenaires">Nos partenaires</h2>
       <ul class="partenaires">
-        <li>Centre social Les Tilleuls</li>
-        <li>Éditions Petit Pion</li>
-        <li>Boulangerie Le Fournil</li>
-        <li>École des Acacias</li>
+        <li><img src="medias/logo-audincourt.webp" alt="Ville d’Audincourt" width="474" height="158" loading="lazy"></li>
+        <li><img src="medias/logo-chez-anthony.webp" alt="Chez Anthony, pâtisserie-boulangerie" width="306" height="306" loading="lazy"></li>
+        <li><img src="medias/logo-hasbro.webp" alt="Hasbro" width="243" height="264" loading="lazy"></li>
+        <li><img src="medias/logo-mattel.webp" alt="Mattel" width="270" height="270" loading="lazy"></li>
       </ul>
     </section>
   </main>

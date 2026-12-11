@@ -17,3 +17,14 @@ Fournies en JPEG, 1920 px au plus sur le plus grand côté. À toi de les expor
 | `fiche-1-galerie-2.jpg` | Fiche 1 · galerie | Photo de [Robert Coelho](https://unsplash.com/@robert_coelho?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/six-assorted-color-dice-laNNTAth9vs?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-1.jpg` | Fiche 2 · galerie | Photo de [Fox & Hyde](https://unsplash.com/@foxandhyde?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/a-group-of-objects-on-a-table-XgPf6yNdppI?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-2.jpg` | Fiche 2 · galerie | Photo de [Michał Parzuchowski](https://unsplash.com/@mparzuchowski?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/boy-playing-jenga-geNNFqfvw48?utm_source=sae105_kit&utm_medium=referral) |
+
+## Médias ajoutés au kit
+
+| Fichier | Emplacement | Crédit |
+|---|---|---|
+| `soiree-jeux.mp4` (et son aperçu `soiree-jeux.webp`) | La ludothèque · vidéo | Vidéo de Pixabay sur Pexels |
+| `plan-acces.webp` | Contact · plan d’accès | © Google (capture de plan, à vérifier) |
+| `logo-audincourt.webp` | La ludothèque · partenaires | Logo de la Ville d’Audincourt, propriété de son détenteur |
+| `logo-chez-anthony.webp` | La ludothèque · partenaires | Logo de Chez Anthony, pâtisserie-boulangerie, propriété de son détenteur |
+| `logo-hasbro.webp` | La ludothèque · partenaires | Logo Hasbro, marque déposée de Hasbro, Inc. |
+| `logo-mattel.webp` | La ludothèque · partenaires | Logo Mattel, marque déposée de Mattel, Inc. |

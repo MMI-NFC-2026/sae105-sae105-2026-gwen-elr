@@ -7,7 +7,8 @@
   <meta name="description" content="Lanterne, jeu coopératif de 2 à 5 joueurs dès 8 ans : rallumez ensemble le phare avant que les bateaux ne s’échouent. À emprunter au Dé Rouge.">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.add("js");</script>
-  <script src="js/script.js" defer></script>
+  <script src="src/js/script.js" defer></script>
+  <script src="src/js/visionneuse.js" defer></script>
 </head>
 <body>
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -16,7 +17,7 @@
     <a class="logo" href="index.html"><svg class="icone icone--logo" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>Le Dé Rouge</a>
 
     <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu-principal">
-      <svg class="icone icone--menu" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><span class="sr-only">Menu</span>
+      <svg class="icone icone--menu" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><svg class="icone icone--fermer" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span class="sr-only">Menu</span>
     </button>
 
     <nav class="nav-principale" id="menu-principal" aria-label="Navigation principale">
@@ -45,7 +46,7 @@
         <p class="chapo">Une nuit de tempête, un phare éteint : ensemble, vous devez rallumer la lanterne avant que les bateaux ne s’échouent. On gagne ou on perd tous ensemble.</p>
       </div>
       <figure class="fiche-entete__photo">
-        <img class="fiche-entete__image" src="medias/item-1-lanterne.webp" alt="Des mains déplacent des pions sur un grand plateau, entouré de cartes à portraits" width="1920" height="1280">
+        <a class="agrandir" href="medias/item-1-lanterne.webp"><span class="sr-only">Agrandir la photo : </span><img class="fiche-entete__image" src="medias/item-1-lanterne.webp" alt="Des mains déplacent des pions sur un grand plateau, entouré de cartes à portraits" width="1920" height="1280"></a>
         <figcaption>Une partie de Lanterne : autour de la table, personne ne joue contre personne.</figcaption>
       </figure>
     </div>
@@ -94,8 +95,8 @@
     <section aria-labelledby="titre-images">
       <h2 id="titre-images">En images</h2>
       <ul class="galerie">
-        <li><img class="galerie__photo" src="medias/fiche-1-galerie-1.webp" alt="Des amis jouent à un jeu de plateau autour d’une table en terrasse" width="1920" height="1305" loading="lazy"></li>
-        <li><img class="galerie__photo" src="medias/fiche-1-galerie-2.webp" alt="Des dés colorés et des pions en bois en gros plan sur un plateau" width="1280" height="1920" loading="lazy"></li>
+        <li><a class="agrandir" href="medias/fiche-1-galerie-1.webp"><span class="sr-only">Agrandir la photo : </span><img class="galerie__photo" src="medias/fiche-1-galerie-1.webp" alt="Des amis jouent à un jeu de plateau autour d’une table en terrasse" width="1920" height="1305" loading="lazy"></a></li>
+        <li><a class="agrandir" href="medias/fiche-1-galerie-2.webp"><span class="sr-only">Agrandir la photo : </span><img class="galerie__photo" src="medias/fiche-1-galerie-2.webp" alt="Des dés colorés et des pions en bois en gros plan sur un plateau" width="1280" height="1920" loading="lazy"></a></li>
       </ul>
     </section>
 
